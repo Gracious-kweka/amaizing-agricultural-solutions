@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AMAZING AGRICULTURAL SOLUTIONS LIMITED | For Better Life of the World</title>
+    <meta name="description" content="AMAZING AGRICULTURAL SOLUTIONS LIMITED - Leading agricultural innovation in Africa. Bio-fertilizers, soil health, microbial technology."/>
+    <link rel="stylesheet" href="css/style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== SCROLL PROGRESS BAR ===== -->
+<div id="scrollProgress"></div>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader">
+    <div class="loader-leaf"><i class="fas fa-seedling"></i></div>
+    <p>AMAZING AGRICULTURAL SOLUTIONS</p>
+</div>
+
+<!-- ===== CURSOR GLOW ===== -->
+<div id="cursorGlow"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+    <div class="container nav-container">
+        <a href="#" class="logo">
+            <img src="assets/logo.jpg" alt="AMAZING AGRI Logo" class="logo-img"/>
+            <span class="logo-text">AMAZING AGRI</span>
+        </a>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        <div class="nav-toggles">
+            <button class="toggle-btn lang-toggle" id="langToggle" title="Switch language">EN</button>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero" class="nav-link active" data-i18n="nav-home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-i18n="nav-about">About</a></li>
+            <li><a href="#solutions" class="nav-link" data-i18n="nav-solutions">Solutions</a></li>
+            <li><a href="#products" class="nav-link" data-i18n="nav-products">Products</a></li>
+            <li><a href="#impact" class="nav-link" data-i18n="nav-impact">Impact</a></li>
+            <li><a href="#gallery" class="nav-link" data-i18n="nav-gallery">Gallery</a></li>
+            <li><a href="#videos" class="nav-link" data-i18n="nav-videos">Videos</a></li>
+            <li><a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== 1. HERO SECTION ===== -->
+<section id="hero">
+    <div class="hero-overlay"></div>
+    <img src="assets/mahindi.jpg" alt="African maize farm" class="hero-image-fallback"/>
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/mahindi.jpg">
+        <source src="assets/hero-video.mp4" type="video/mp4"/>
+    </video>
+    <div class="hero-content container">
+        <span class="hero-badge" data-i18n="hero-badge">AMAZING AGRICULTURAL SOLUTIONS LIMITED</span>
+        <h1 class="hero-title" data-i18n="hero-title">For Better Life<br/>of the World</h1>
+        <div class="hero-typing-wrapper">
+            <span class="typing-label" data-i18n="hero-typing-label">Tunatoa</span>
+            <span class="typing-text" id="typingText"></span>
+            <span class="typing-cursor">|</span>
+        </div>
+        <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary" data-i18n="hero-btn-solutions"><i class="fas fa-seedling"></i> Explore Our Solutions</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero-btn-partner"><i class="fas fa-handshake"></i> Partner With Us</a>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat"><span class="counter" data-target="60">0</span><span>%+</span><small data-i18n="hero-stat-yield">Yield Increase</small></div>
+            <div class="hero-stat"><span class="counter" data-target="12">0</span><small data-i18n="hero-stat-countries">Countries</small></div>
+        </div>
+    </div>
+    <div class="scroll-indicator"><span data-i18n="scroll">Scroll</span><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== ABOUT / COMPANY PROFILE ===== -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="about-tag">Company Profile</span>
+            <h2 class="split-text" data-i18n="about-title">Wasifu wa Kampuni</h2>
+            <p data-i18n="about-desc">AMAZING AGRICULTURAL SOLUTIONS LIMITED — For Better Life of the World.</p>
+        </div>
+
+        <!-- Overview -->
+        <div class="about-overview reveal">
+            <div class="about-overview-text">
+                <h3 data-i18n="about-overview-title">Utangulizi wa Kampuni <span>Company Overview</span></h3>
+                <p data-i18n="about-overview-p1">AMAZING AGRICULTURAL SOLUTIONS LIMITED is an innovative agribusiness company dedicated to providing sustainable solutions in agriculture, livestock, fisheries, and environmental conservation. The company is committed to improving productivity, promoting food security, enhancing animal health, and supporting community development through modern and environmentally friendly practices.</p>
+                <p data-i18n="about-overview-p2">Our focus is to empower farmers, livestock keepers, and agricultural stakeholders with reliable products, knowledge, and technologies that contribute to economic growth and sustainable development.</p>
+            </div>
+            <div class="about-overview-img">
+                <img src="assets/farm-scene-1.jpg" alt="Amazing Agri farming impact"/>
+            </div>
+        </div>
+
+        <!-- Philosophy -->
+        <div class="about-philosophy reveal">
+            <i class="fas fa-quote-left"></i>
+            <blockquote>
+                <p data-i18n="philosophy-text">We believe that a better world begins with sustainable agriculture, healthy livestock, environmental protection, and continuous innovation. Through quality products and services, we strive to improve the livelihoods of farmers and communities while preserving natural resources for future generations.</p>
+                <footer data-i18n="philosophy-footer">— Falsafa ya Kampuni <span>Company Philosophy</span></footer>
+            </blockquote>
+        </div>
+
+        <!-- Vision Mission Aim -->
+        <div class="vma-grid">
+            <div class="vma-card reveal" style="background: linear-gradient(135deg, #1b4332, #2d6a4f);">
+                <div class="vma-icon"><i class="fas fa-eye"></i></div>
+                <h4 data-i18n="vma-vision"><span>Vision</span></h4>
+                <p data-i18n="vma-vision-p">To become a leading global agricultural solutions company that transforms farming and livestock production through innovation, sustainability, and excellence for a better world.</p>
+            </div>
+            <div class="vma-card reveal" style="background: linear-gradient(135deg, #2d6a4f, #40916c);">
+                <div class="vma-icon"><i class="fas fa-rocket"></i></div>
+                <h4 data-i18n="vma-mission"><span>Mission</span></h4>
+                <p data-i18n="vma-mission-p">To provide innovative, effective, and sustainable agricultural solutions that improve productivity, protect the environment, and enhance the quality of life for farmers, livestock keepers, and communities worldwide.</p>
+            </div>
+            <div class="vma-card reveal" style="background: linear-gradient(135deg, #40916c, #52b788);">
+                <div class="vma-icon"><i class="fas fa-bullseye"></i></div>
+                <h4 data-i18n="vma-aim"><span>Aim</span></h4>
+                <p data-i18n="vma-aim-p">To empower farmers and livestock keepers with quality products, practical knowledge, and modern technologies that increase productivity, improve income, strengthen food security, and build resilient communities.</p>
+            </div>
+        </div>
+
+        <!-- Core Values -->
+        <div class="about-values">
+            <h3 class="about-subtitle" data-i18n="values-title">Maadili ya Kampuni <span>Core Values</span></h3>
+            <div class="values-grid">
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h4 data-i18n="val-1-title">Innovation</h4>
+                    <p data-i18n="val-1-desc">We continuously develop modern agricultural solutions that address real-world farming challenges.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                    <h4 data-i18n="val-2-title">Integrity</h4>
+                    <p data-i18n="val-2-desc">We conduct our business with honesty, transparency, accountability, and professionalism.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-medal"></i></div>
+                    <h4 data-i18n="val-3-title">Quality</h4>
+                    <p data-i18n="val-3-desc">We are committed to delivering products and services of the highest quality standards.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-leaf"></i></div>
+                    <h4 data-i18n="val-4-title">Sustainability</h4>
+                    <p data-i18n="val-4-desc">We promote environmentally responsible practices that ensure long-term agricultural success.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h4 data-i18n="val-5-title">Customer Commitment</h4>
+                    <p data-i18n="val-5-desc">Our customers' success is our priority, and we strive to exceed their expectations.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-trophy"></i></div>
+                    <h4 data-i18n="val-6-title">Excellence</h4>
+                    <p data-i18n="val-6-desc">We pursue excellence in every aspect of our operations and services.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-users"></i></div>
+                    <h4 data-i18n="val-7-title">Teamwork</h4>
+                    <p data-i18n="val-7-desc">We believe in collaboration, partnership, and mutual respect to achieve common goals.</p>
+                </div>
+                <div class="value-card reveal">
+                    <div class="value-icon"><i class="fas fa-globe"></i></div>
+                    <h4 data-i18n="val-8-title">Social Responsibility</h4>
+                    <p data-i18n="val-8-desc">We contribute positively to society through sustainable agricultural development and community empowerment.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Culture + Products + Why Choose + Goals -->
+        <div class="about-details">
+            <div class="about-card reveal">
+                <h3 data-i18n="about-culture-title"><i class="fas fa-users-cog"></i> Utamaduni wa Kampuni <span>Our Culture</span></h3>
+                <p data-i18n="about-culture-p">At AMAZING AGRICULTURAL SOLUTIONS LIMITED, we promote a culture of:</p>
+                <ul class="culture-list">
+                    <li><i class="fas fa-check-circle"></i> Innovation and continuous improvement</li>
+                    <li><i class="fas fa-check-circle"></i> Integrity and professionalism</li>
+                    <li><i class="fas fa-check-circle"></i> Customer satisfaction and trust</li>
+                    <li><i class="fas fa-check-circle"></i> Environmental responsibility</li>
+                    <li><i class="fas fa-check-circle"></i> Teamwork and mutual respect</li>
+                    <li><i class="fas fa-check-circle"></i> Excellence in service delivery</li>
+                    <li><i class="fas fa-check-circle"></i> Commitment to sustainable agriculture</li>
+                    <li><i class="fas fa-check-circle"></i> Community empowerment and social impact</li>
+                </ul>
+            </div>
+            <div class="about-card reveal">
+                <h3 data-i18n="about-products-title"><i class="fas fa-box-open"></i> Bidhaa na Huduma <span>Products &amp; Services</span></h3>
+                <div class="product-highlight">
+                    <span class="product-highlight-badge" data-i18n="ph-badge-current">Current</span>
+                    <h4 data-i18n="ph-title">BIO SHAMBA SHIELD</h4>
+                    <p data-i18n="ph-desc">A natural and innovative solution designed to support livestock health, strengthen immunity, improve productivity, and promote sustainable livestock management.</p>
+                </div>
+                <div class="product-highlight future">
+                    <span class="product-highlight-badge" data-i18n="ph-badge-future">Future</span>
+                    <h4 data-i18n="ph-coming-title">Coming Services</h4>
+                    <ul>
+                        <li><i class="fas fa-arrow-right"></i> Agricultural consultancy</li>
+                        <li><i class="fas fa-arrow-right"></i> Farmer training and capacity building</li>
+                        <li><i class="fas fa-arrow-right"></i> Sustainable farming solutions</li>
+                        <li><i class="fas fa-arrow-right"></i> Livestock management support</li>
+                        <li><i class="fas fa-arrow-right"></i> Environmental conservation initiatives</li>
+                        <li><i class="fas fa-arrow-right"></i> Agricultural technology promotion</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="about-card reveal">
+                <h3 data-i18n="about-why-title"><i class="fas fa-star"></i> Kwanini Utuchague? <span>Why Choose Us</span></h3>
+                <ul class="why-list">
+                    <li><i class="fas fa-check-double"></i> Innovative and sustainable solutions</li>
+                    <li><i class="fas fa-check-double"></i> Commitment to quality and excellence</li>
+                    <li><i class="fas fa-check-double"></i> Customer-centered approach</li>
+                    <li><i class="fas fa-check-double"></i> Professional and experienced team</li>
+                    <li><i class="fas fa-check-double"></i> Environmentally responsible practices</li>
+                    <li><i class="fas fa-check-double"></i> Long-term partnerships with farmers and stakeholders</li>
+                    <li><i class="fas fa-check-double"></i> Dedication to improving agricultural productivity and livelihoods</li>
+                </ul>
+            </div>
+            <div class="about-card reveal">
+                <h3 data-i18n="about-goals-title"><i class="fas fa-chart-line"></i> Malengo ya Miaka Mitano <span>Five-Year Strategic Goals</span></h3>
+                <ul class="goals-list">
+                    <li><span class="goal-num">01</span> Expand the distribution of BIO SHAMBA SHIELD across Tanzania</li>
+                    <li><span class="goal-num">02</span> Develop additional agricultural and livestock solutions</li>
+                    <li><span class="goal-num">03</span> Strengthen partnerships with farmers, institutions, and investors</li>
+                    <li><span class="goal-num">04</span> Expand into East African markets</li>
+                    <li><span class="goal-num">05</span> Promote sustainable agriculture and environmental conservation</li>
+                    <li><span class="goal-num">06</span> Create employment opportunities and contribute to economic growth</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Closing Statement -->
+        <div class="about-closing reveal">
+            <div class="closing-content">
+                <i class="fas fa-quote-right"></i>
+                <p data-i18n="closing-p">Together, we are building a healthier, more productive, and sustainable future for agriculture, livestock, and communities.</p>
+                <h4>AMAZING AGRICULTURAL SOLUTIONS LIMITED</h4>
+                <span data-i18n="closing-sub">For Better Life of the World.</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== 2. SMART AGRICULTURE SOLUTIONS ===== -->
+<section id="solutions" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="solutions-tag">What We Do</span>
+            <h2 class="split-text" data-i18n="solutions-title">Smart Agriculture Solutions</h2>
+            <p data-i18n="solutions-desc">Tunabadilisha kilimo kupitia teknolojia za kisasa na suluhisho rafiki kwa mazingira</p>
+        </div>
+        <div class="solutions-grid">
+            <div class="solution-card reveal" data-delay="0">
+                <div class="solution-icon"><i class="fas fa-seedling"></i></div>
+                <h3 data-i18n="sol-1-title">Soil Health Improvement</h3>
+                <p data-i18n="sol-1-desc">Kuimarisha rutuba ya udongo kwa teknolojia za microbial zinazorejesha madini na kuongeza uwezo wa uzalishaji.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-1-li-1">Microbial soil restoration</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-1-li-2">Organic matter enrichment</span></li>
+                </ul>
+            </div>
+            <div class="solution-card reveal" data-delay="100">
+                <div class="solution-icon"><i class="fas fa-recycle"></i></div>
+                <h3 data-i18n="sol-2-title">Organic Fertilizers</h3>
+                <p data-i18n="sol-2-desc">Mbolea za asili zinazotengenezwa kwa teknolojya ya hali ya juu kuongeza uzalishaji bila kuharibu udongo.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-2-li-1">100% organic inputs</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-2-li-2">Cost-effective farming</span></li>
+                </ul>
+            </div>
+            <div class="solution-card reveal" data-delay="200">
+                <div class="solution-icon"><i class="fas fa-microscope"></i></div>
+                <h3 data-i18n="sol-3-title">Microbial Technology</h3>
+                <p data-i18n="sol-3-desc">Teknolojia ya vijidudu hai kuboresha afya ya mimea na kuongeza upinzani dhidi ya magonjwa.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-3-li-1">Beneficial microorganisms</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-3-li-2">Natural disease resistance</span></li>
+                </ul>
+            </div>
+            <div class="solution-card reveal" data-delay="300">
+                <div class="solution-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 data-i18n="sol-4-title">Crop Protection</h3>
+                <p data-i18n="sol-4-desc">Suluhisho za asili za kulinda mazao dhidi ya magonjwa na wadudu bila kemikali hatari.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-4-li-1">Natural pest control</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="sol-4-li-2">Eco-friendly solutions</span></li>
+                </ul>
+                <div class="solution-img-wrapper">
+                    <img src="assets/maua-bamia.jpg" alt="Healthy okra flowers - natural crop protection" class="solution-thumb"/>
+                    <span class="solution-img-caption" data-i18n="sol-4-caption">Maua ya Bamia yenye afya — ushahidi wa kinga ya asili</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PARALLAX DIVIDER 1 ===== -->
+<section class="parallax-section" style="background-image: url('assets/mahindi.jpg');">
+    <div class="parallax-overlay"></div>
+    <div class="container parallax-content">
+        <h2 data-text="Kilimo Bora, Maisha Bora" data-i18n="parallax-1-title">Kilimo Bora, Maisha Bora</h2>
+        <p data-i18n="parallax-1-desc">Better Farming, Better Life — empowering African farmers with sustainable technology</p>
+    </div>
+</section>
+
+<!-- ===== 3. PRODUCTS SECTION ===== -->
+<section id="products" class="section bg-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="products-tag">Our Products</span>
+            <h2 class="split-text" data-i18n="products-title">Premium Agricultural Solutions</h2>
+            <p data-i18n="products-desc">Bidhaa za kisasa zenye ubora wa kimataifa kwa mkulima wa Afrika</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card reveal" data-delay="0">
+                <div class="product-img">
+                    <img src="assets/mahindi.jpg" alt="Liquid Bio Fertilizer on maize crop"/>
+                    <span class="product-badge">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="prod-1-title">Liquid Bio Fertilizer</h3>
+                    <p data-i18n="prod-1-desc">Mbolea ya maji yenye vijidudu hai inayoongeza rutuba ya udongo na kuchochea ukuaji wa mimea. Matokeo yanaonekana kwenye mazao ya mahindi na mengineyo.</p>
+                    <div class="product-benefits">
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-1-ben-1">Rapid absorption</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-1-ben-2">40% more yield</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-1-ben-3">Easy application</span></span>
+                    </div>
+                    <a href="#" class="btn btn-outline quick-view-btn" data-product="Liquid Bio Fertilizer" data-i18n="quick-view">Quick View</a>
+                </div>
+            </div>
+            <div class="product-card reveal" data-delay="100">
+                <div class="product-img">
+                    <img src="assets/maboga.jpg" alt="Soil Microbial Activator for pumpkins"/>
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="prod-2-title">Soil Microbial Activator</h3>
+                    <p data-i18n="prod-2-desc">Kichocheo cha vijidudu hai kinachorejesha afya ya udongo na kuongeza rutuba ya asili. Mazao kama maboga yanastawi vizuri.</p>
+                    <div class="product-benefits">
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-2-ben-1">Restores soil health</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-2-ben-2">Reduces fertilizer need</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-2-ben-3">Long-term fertility</span></span>
+                    </div>
+                    <a href="#" class="btn btn-outline quick-view-btn" data-product="Soil Microbial Activator" data-i18n="quick-view">Quick View</a>
+                </div>
+            </div>
+            <div class="product-card reveal" data-delay="200">
+                <div class="product-img">
+                    <img src="assets/bamia.jpg" alt="Natural Pest Control for okra"/>
+                    <span class="product-badge">Organic</span>
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="prod-3-title">Natural Pest Control</h3>
+                    <p data-i18n="prod-3-desc">Dawa ya asili ya kuudhibiti wadudu na magonjwa ya mimea bila kutumia kemikali hatari. Bamia na mazao mengine yanalindwa kwa asili.</p>
+                    <div class="product-benefits">
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-3-ben-1">100% natural</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-3-ben-2">Safe for crops</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-3-ben-3">Eco-friendly</span></span>
+                    </div>
+                    <a href="#" class="btn btn-outline quick-view-btn" data-product="Natural Pest Control" data-i18n="quick-view">Quick View</a>
+                </div>
+            </div>
+            <div class="product-card reveal" data-delay="300">
+                <div class="product-img">
+                    <img src="assets/passion.jpg" alt="Plant Growth Booster for passion fruits"/>
+                    <span class="product-badge">Popular</span>
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="prod-4-title">Plant Growth Booster</h3>
+                    <p data-i18n="prod-4-desc">Kichocheo cha ukuaji cha asili kinachoongeza mavuno na kuboresha ubora wa mazao. Matunda kama passion yanakuwa makubwa na yenye ubora.</p>
+                    <div class="product-benefits">
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-4-ben-1">Faster growth</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-4-ben-2">Higher quality yield</span></span>
+                        <span><i class="fas fa-check"></i> <span data-i18n="prod-4-ben-3">Drought resistance</span></span>
+                    </div>
+                    <a href="#" class="btn btn-outline quick-view-btn" data-product="Plant Growth Booster" data-i18n="quick-view">Quick View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SOIL HEALTH METER ===== -->
+<section class="soil-meter-section">
+    <div class="container">
+        <div class="meter-wrapper">
+            <div class="meter-content">
+                <span class="section-tag" data-i18n="meter-tag">Interactive Tool</span>
+                <h2 data-i18n="meter-title">Check Your Soil Health Score</h2>
+                <p data-i18n="meter-desc">Pata tathmini ya haraka ya afya ya udongo wako na upate mapendekezo ya bidhaa zinazofaa</p>
+                <div class="meter-controls">
+                    <div class="meter-slider-group">
+                        <label><span data-i18n="meter-som">Soil Organic Matter</span> <span id="somVal">Medium</span></label>
+                        <input type="range" id="somSlider" min="0" max="100" value="50"/>
+                    </div>
+                    <div class="meter-slider-group">
+                        <label><span data-i18n="meter-moist">Moisture Level</span> <span id="moistVal">Medium</span></label>
+                        <input type="range" id="moistSlider" min="0" max="100" value="50"/>
+                    </div>
+                    <div class="meter-slider-group">
+                        <label><span data-i18n="meter-micro">Microbial Activity</span> <span id="microVal">Medium</span></label>
+                        <input type="range" id="microSlider" min="0" max="100" value="50"/>
+                    </div>
+                </div>
+            </div>
+            <div class="meter-visual">
+                <canvas id="soilGauge" width="280" height="280"></canvas>
+                <div class="gauge-score">
+                    <span id="gaugeScore">65</span>
+                    <small>/100</small>
+                    <p id="gaugeLabel">Fair</p>
+                </div>
+                <div class="gauge-recommendation" id="gaugeRec">
+                    <i class="fas fa-leaf"></i> Try our Soil Microbial Activator
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== 4. FARMER IMPACT with Image Carousel ===== -->
+<section id="impact" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="impact-tag">Our Impact</span>
+            <h2 class="split-text" data-i18n="impact-title">Transforming Farmers' Lives</h2>
+            <p data-i18n="impact-desc">Matokeo halisi tunayowaletea wakulima wa Afrika</p>
+        </div>
+        <div class="impact-grid">
+            <div class="impact-card reveal" style="background: linear-gradient(135deg, #1b4332, #2d6a4f);">
+                <div class="impact-icon"><i class="fas fa-chart-bar"></i></div>
+                <div class="impact-number"><span class="counter" data-target="60">0</span><span>%</span></div>
+                <h3 data-i18n="impact-yield-title">Yield Increase</h3>
+                <p data-i18n="impact-yield-desc">Mavuno yanaongezeka kwa asilimia 30 hadi 60 kwa kutumia bidhaa zetu</p>
+            </div>
+            <div class="impact-card reveal" style="background: linear-gradient(135deg, #2d6a4f, #40916c);">
+                <div class="impact-icon"><i class="fas fa-tree"></i></div>
+                <div class="impact-number"><span class="counter" data-target="85">0</span><span>%</span></div>
+                <h3 data-i18n="impact-soil-title">Soil Health Improved</h3>
+                <p data-i18n="impact-soil-desc">Asilimia 85 ya wakulima wanaripoti kuboreka kwa afya ya udongo wao</p>
+            </div>
+            <div class="impact-card reveal" style="background: linear-gradient(135deg, #40916c, #52b788);">
+                <div class="impact-icon"><i class="fas fa-coins"></i></div>
+                <div class="impact-number"><span class="counter" data-target="40">0</span><span>%</span></div>
+                <h3 data-i18n="impact-cost-title">Cost Reduction</h3>
+                <p data-i18n="impact-cost-desc">Kupunguza gharama za pembejeo kwa hadi asilimia 40</p>
+            </div>
+
+        </div>
+
+        <!-- FARMER STORIES CAROUSEL -->
+        <div class="farmer-carousel">
+            <h3 class="carousel-title" data-i18n="carousel-title">Matunio ya Wakulima Wetu <span>Farmer Stories</span></h3>
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <img src="assets/mahindi.jpg" alt="Juma's maize farm"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Bidhaa zao zimebadilisha kabisa kilimo changu. Mavuno yameongezeka mara mbili na gharama zimepungua."</p>
+                            <strong>— Juma M.</strong>
+                            <span>Maize Farmer, Tanzania</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/mchicha.jpg" alt="Anna's vegetable farm"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Mchicha wangu haujawahi kuwa mzuri kama huu. Teknolojia yao imebadilisha kabisa kilimo changu."</p>
+                            <strong>— Anna N.</strong>
+                            <span>Vegetable Farmer, Kenya</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/maboga.jpg" alt="Peter's pumpkin harvest"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Maboga yangu yamekuwa makubwa na mengi zaidi. Nimepata faida kubwa msimu huu."</p>
+                            <strong>— Peter K.</strong>
+                            <span>Pumpkin Farmer, Uganda</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/passion.jpg" alt="Grace's passion fruits"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Passion zangu zinauzwa kwa bei ya juu kutokana na ubora. Asanteni Amazing Agri!"</p>
+                            <strong>— Grace O.</strong>
+                            <span>Passion Fruit Farmer, Tanzania</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/matunda-tope-tope.jpg" alt="Local fruit harvest"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Bio fertilizer imeongeza rutuba ya udongo wangu sana. Matunda yangu yamejaa vitamini."</p>
+                            <strong>— David S.</strong>
+                            <span>Mixed Crop Farmer, Rwanda</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/farmer-team.jpg" alt="Amazing Agri team with farmers"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Timu ya Amazing Agri inatusaidia kila hatua. Mavuno yetu yamebadilika kabisa!"</p>
+                            <strong>— Farmer Group</strong>
+                            <span>Morogoro, Tanzania</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/farm-scene-1.jpg" alt="Healthy crops on farm"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Tangu nianze kutumia bidhaa hizi, shamba langu limebadilika kabisa. Mazao yanastawi!"</p>
+                            <strong>— Halima K.</strong>
+                            <span>Mixed Crop Farmer, Tanzania</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/farm-scene-4.jpg" alt="Vibrant crop growth"/>
+                        <div class="slide-content">
+                            <div class="slide-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Bio fertilizer imeongeza rutuba ya udongo na mavuno yameongezeka mara mbili."</p>
+                            <strong>— Paul M.</strong>
+                            <span>Vegetable Farmer, Kenya</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn carousel-next"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PARALLAX DIVIDER 2 ===== -->
+<section class="parallax-section" style="background-image: url('assets/mchicha.jpg');">
+    <div class="parallax-overlay"></div>
+    <div class="container parallax-content">
+        <h2 data-text="Healthy Soil, Healthy Crops" data-i18n="parallax-2-title">Healthy Soil, Healthy Crops</h2>
+        <p data-i18n="parallax-2-desc">Our microbial technology restores soil health naturally for sustainable farming</p>
+    </div>
+</section>
+
+<!-- ===== GALLERY SECTION ===== -->
+<section id="gallery" class="section bg-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="gallery-tag">Our Gallery</span>
+            <h2 class="split-text" data-i18n="gallery-title">See the Difference</h2>
+            <p data-i18n="gallery-desc">Picha za wakulima wetu, mazao yao, na athari za bidhaa zetu shambani</p>
+        </div>
+        <div class="gallery-filters">
+            <button class="gallery-filter active" data-filter="all" data-i18n="gallery-all">All</button>
+            <button class="gallery-filter" data-filter="crops" data-i18n="gallery-crops">Mazao</button>
+            <button class="gallery-filter" data-filter="farmers" data-i18n="gallery-farmers">Wakulima</button>
+            <button class="gallery-filter" data-filter="products" data-i18n="gallery-products">Bidhaa</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/mahindi.jpg" alt="Maize crop thriving with bio-fertilizer"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-1">Mahindi Yenye Afya</h4>
+                    <p data-i18n="gal-desc-1">Maize crop treated with Liquid Bio Fertilizer — 50% yield increase</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/maboga.jpg" alt="Pumpkin harvest with organic fertilizers"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-2">Maboga Bora</h4>
+                    <p data-i18n="gal-desc-2">Pumpkins grown using Soil Microbial Activator — larger and healthier</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/bamia.jpg" alt="Okra crop protected naturally"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-3">Bamia Safi</h4>
+                    <p data-i18n="gal-desc-3">Okra protected with Natural Pest Control — no chemicals used</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/maua-bamia.jpg" alt="Okra flowers showing healthy growth"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-4">Maua ya Bamia</h4>
+                    <p data-i18n="gal-desc-4">Okra flowers in full bloom — sign of healthy soil and plant vitality</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/passion.jpg" alt="Passion fruit harvest"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-5">Passion Fruit Bora</h4>
+                    <p data-i18n="gal-desc-5">Passion fruits grown with Plant Growth Booster — high quality yield</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/matunda-tope-tope.jpg" alt="Traditional fruit harvest"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-6">Matunda ya Asili</h4>
+                    <p data-i18n="gal-desc-6">Traditional fruits thriving with our organic soil enrichment program</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="farmers">
+                <img src="assets/mchicha.jpg" alt="Farmer with healthy spinach harvest"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-7">Mchicha wa Kienyeji</h4>
+                    <p data-i18n="gal-desc-7">Local spinach grown organically — farmer reports 60% more harvest</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="farmers">
+                <img src="assets/mahindi.jpg" alt="Proud maize farmer"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-8">Mkulima Anaefanikiwa</h4>
+                    <p data-i18n="gal-desc-8">A proud farmer showcasing his maize harvest after using our solutions</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/farm-landscape.jpg" alt="Vast farm landscape with healthy crops"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-9">Shamba Kubwa Lenye Afya</h4>
+                    <p data-i18n="gal-desc-9">Vast farmland transformed with Amazing Agri solutions — healthy, green, productive</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="farmers">
+                <img src="assets/farmer-team.jpg" alt="Amazing Agri team with farmers"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-10">Timu na Wakulima</h4>
+                    <p data-i18n="gal-desc-10">Amazing Agricultural Solutions team working hand-in-hand with local farmers</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/farm-scene-1.jpg" alt="Healthy crops on the farm"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-11">Mazao Yenye Afya</h4>
+                    <p data-i18n="gal-desc-11">Healthy thriving crops treated with Amazing Agri organic solutions</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/farm-scene-2.jpg" alt="Lush green farmland"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-12">Shamba la Kijani</h4>
+                    <p data-i18n="gal-desc-12">Lush green farmland showing the power of sustainable agriculture</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="farmers">
+                <img src="assets/farm-scene-3.jpg" alt="Farmer working in the field"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-13">Mkulima Kazini</h4>
+                    <p data-i18n="gal-desc-13">A dedicated farmer using our bio-fertilizer for better harvests</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/farm-scene-4.jpg" alt="Vibrant crop growth"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-14">Ukuaji Bora wa Mazao</h4>
+                    <p data-i18n="gal-desc-14">Vibrant crop growth achieved through microbial technology</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="farmers">
+                <img src="assets/farm-scene-5.jpg" alt="Community farming success"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-15">Jamii ya Wakulima</h4>
+                    <p data-i18n="gal-desc-15">Farming communities coming together for a sustainable future</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="crops">
+                <img src="assets/farm-scene-6.jpg" alt="Bountiful harvest"/>
+                <div class="gallery-overlay">
+                    <h4 data-i18n="gal-ov-16">Mavuno Mengi</h4>
+                    <p data-i18n="gal-desc-16">A bountiful harvest made possible with Amazing Agri solutions</p>
+                    <span class="gallery-expand"><i class="fas fa-expand"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== VIDEO GALLERY ===== -->
+<section id="videos" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="videos-tag">Video Highlights</span>
+            <h2 class="split-text" data-i18n="videos-title">See Amazing Agri in Action</h2>
+            <p data-i18n="videos-desc">Video za mashamba yetu na wakulima wanaotumia bidhaa zetu</p>
+        </div>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video class="video-player" muted playsinline preload="metadata" poster="assets/farm-scene-1.jpg">
+                        <source src="assets/farm-video-1.mp4" type="video/mp4"/>
+                    </video>
+                    <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h4 data-i18n="vid-1-title">Our Farming Impact</h4>
+                    <p data-i18n="vid-1-desc">Angalia jinsi bidhaa zetu zinavyobadilisha kilimo</p>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video class="video-player" muted playsinline preload="metadata" poster="assets/farm-scene-4.jpg">
+                        <source src="assets/farm-video-2.mp4" type="video/mp4"/>
+                    </video>
+                    <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h4 data-i18n="vid-2-title">Farmer Success Story</h4>
+                    <p data-i18n="vid-2-desc">Wakulima wakielezea uzoefu wao na Amazing Agri</p>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video class="video-player" muted playsinline preload="metadata" poster="assets/farm-scene-6.jpg">
+                        <source src="assets/farm-video-3.mp4" type="video/mp4"/>
+                    </video>
+                    <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="video-info">
+                    <h4 data-i18n="vid-3-title">Our Solutions at Work</h4>
+                    <p data-i18n="vid-3-desc">Teknolojia yetu ikiwa kazini mashambani</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <span class="lightbox-prev"><i class="fas fa-chevron-left"></i></span>
+    <span class="lightbox-next"><i class="fas fa-chevron-right"></i></span>
+    <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt=""/>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+</div>
+
+<!-- ===== PRODUCT QUICK VIEW MODAL ===== -->
+<div id="productModal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img id="modalProductImg" src="" alt=""/>
+            </div>
+            <div class="modal-info">
+                <span class="modal-badge" id="modalBadge">Best Seller</span>
+                <h2 id="modalTitle">Product Name</h2>
+                <p id="modalDesc">Product description here</p>
+                <div class="modal-benefits" id="modalBenefits"></div>
+                <a href="#contact" class="btn btn-primary" data-i18n="inquiry-btn"><i class="fas fa-shopping-cart"></i> Inquire Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== 5. INVESTORS SECTION ===== -->
+<!-- ===== FAQ SECTION ===== -->
+<section class="faq-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="faq-tag">FAQ</span>
+            <h2 class="split-text" data-i18n="faq-title">Maswali Yanayoulizwa Mara Kwa Mara</h2>
+            <p data-i18n="faq-desc">Common questions about our products and services</p>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span data-i18n="faq-q-1">Je, bidhaa zenu ni salama kwa mazingira?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p data-i18n="faq-a-1">Ndiyo, bidhaa zetu zote ni za asili na hazina kemikali hatari. Zinatengenezwa kwa teknolojia ya microbial ambayo ni rafiki kwa mazingira na inasaidia uhifadhi wa bioanuwai.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span data-i18n="faq-q-2">Bidhaa zinaweza kutumika kwa mazao gani?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p data-i18n="faq-a-2">Bidhaa zetu zinafaa kwa mazao mbalimbali ikiwemo mahindi, maboga, bamia, passion, mchicha, matunda, mbogamboga, na mengineyo. Zinafanya kazi vizuri kwenye udongo wa aina zote.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span data-i18n="faq-q-3">Je, mavuno yanaongezeka kwa kiasi gani?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p data-i18n="faq-a-3">Wakulima wetu wanaripoti ongezeko la mavuno kati ya asilimia 30 hadi 60, kulingana na aina ya mazao na hali ya udongo. Wengine wamepata ongezeko zaidi ya mara mbili.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span data-i18n="faq-q-4">Ninaweza kupata bidhaa zenu wapi?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p data-i18n="faq-a-4">Bidhaa zetu zinapatikana katika ofisi zetu za Dar es Salaam, na pia kupitia wafanyabiashara wetu waliopo kote Tanzania, Kenya, Uganda, na Rwanda. Pia tunaweza kukushtumia moja kwa moja.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span data-i18n="faq-q-5">Je, mna mafunzo kwa wakulima?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p data-i18n="faq-a-5">Ndiyo, tunatoa mafunzo kwa wakulima kupitia programu zetu, na pia mafunzo ya ana kwa ana katika vikundi vya wakulima. Tuna timu ya wataalamu wa kilimo inayotoa ushauri.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== 7. CONTACT & GLOBAL PARTNERS ===== -->
+<section id="contact" class="section bg-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="contact-tag">Get In Touch</span>
+            <h2 class="split-text" data-i18n="contact-title">Contact & Global Partners</h2>
+            <p data-i18n="contact-desc">Tuna furaha kusikia kutoka kwako. Wasiliana nasi leo.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4 data-i18n="contact-office">Head Office</h4>
+                        <p>Location: Temeke,<br/>Dar es Salaam</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4 data-i18n="contact-phone">Phone</h4>
+                        <p><a href="tel:+255785439315">+255 785 439 315</a></p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4 data-i18n="contact-email">Email</h4>
+                        <p><a href="mailto:info@amazingagri.co.tz">info@amazingagri.co.tz</a></p>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <a href="https://www.facebook.com/aas2025_tz" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/aas2025_tz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@aas2025_tz" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="contact-map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.35036389213!2d39.14758853931603!3d-6.792354530160865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b6d2c5c2b9b%3A0x8e2c0b3f0b3e0b0!2sDar+es+Salaam!5e0!3m2!1sen!2stz!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <input type="text" data-i18n-placeholder="form-name" placeholder="Your Name" required/>
+                    <input type="email" data-i18n-placeholder="form-email" placeholder="Email Address" required/>
+                </div>
+                <input type="text" data-i18n-placeholder="form-subject" placeholder="Subject"/>
+                <textarea rows="5" data-i18n-placeholder="form-message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary" data-i18n="form-send"><i class="fas fa-paper-plane"></i> Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo.jpg" alt="AMAZING AGRI Logo" class="footer-logo-img"/>
+                <h3>AMAZING AGRICULTURAL<br/>SOLUTIONS LIMITED</h3>
+                <p>For Better Life of the World.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-quick">Quick Links</h4>
+                <ul>
+                    <li><a href="#solutions" data-i18n="nav-solutions">Solutions</a></li>
+                    <li><a href="#products" data-i18n="nav-products">Products</a></li>
+                    <li><a href="#impact" data-i18n="nav-impact">Impact</a></li>
+                    <li><a href="#gallery" data-i18n="nav-gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer-products">Products</h4>
+                <ul>
+                    <li><a href="#products" data-i18n="prod-1-title">Liquid Bio Fertilizer</a></li>
+                    <li><a href="#products" data-i18n="prod-2-title">Soil Microbial Activator</a></li>
+                    <li><a href="#products" data-i18n="prod-3-title">Natural Pest Control</a></li>
+                    <li><a href="#products" data-i18n="prod-4-title">Plant Growth Booster</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer-newsletter">Stay Updated</h4>
+                <p data-i18n="footer-newsletter-p">Subscribe to our newsletter for latest innovations</p>
+                <div class="newsletter-form">
+                    <input type="email" data-i18n-placeholder="footer-email-placeholder" placeholder="Your email"/>
+                    <button><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AMAZING AGRICULTURAL SOLUTIONS LIMITED. <span data-i18n="footer-copy">All rights reserved.</span></p>
+            <p data-i18n="footer-designed">Designed by GPKTechLab.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+<a href="https://wa.me/255785439315" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip" data-i18n="whatsapp-tooltip">Chat with us!</span>
+</a>
+
+<!-- ===== BACK TO TOP ===== -->
+<a href="#hero" class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
